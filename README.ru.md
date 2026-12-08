@@ -13,7 +13,7 @@
 |---|---|
 | Samsung (Tizen, с 2017 года, включая 2022+) | [INSTALL-SAMSUNG.ru.md](INSTALL-SAMSUNG.ru.md) |
 | LG (webOS) | [INSTALL-LG.ru.md](INSTALL-LG.ru.md) |
-| Android TV, ТВ-приставки, телефоны (Android 5+) | [INSTALL-ANDROID.ru.md](INSTALL-ANDROID.ru.md) |
+| Android TV, ТВ-приставки, телефоны (Android 6+) | [INSTALL-ANDROID.ru.md](INSTALL-ANDROID.ru.md) |
 
 ТВ-сервисы (нужен ваш аккаунт): [QINO ТВ](QINO.ru.md) · [Казахтелеком ТВ](KAZAKHTELECOM.ru.md).
 
@@ -42,6 +42,16 @@
 - Сайты читает **сам телевизор**: после установки не нужны ни компьютер, ни сервер. Если сайты
   открываются у вас на компьютере, то должны работать и на телевизоре.
 - Всё, что нужно Fork browser, внутри приложения: свой движок он не загружает с серверов Fork.
+  С версии 1.3.12 это движок Fork browser 1.3.1.
+- **Обновляется сам** (Samsung и LG, начиная с 1.3.12): через минуту после запуска и каждые 12 часов
+  приложение смотрит последний релиз в этом репозитории, загружает новую версию, проверяет её подпись и
+  включает при следующем запуске. Версия, которая не запустилась, пропускается. Если меняется сам пакет,
+  приложение нужно установить заново; портал об этом скажет. Android: установите новый `FxmlKino.apk` из
+  релиза.
+- **Настройки** на портале: **При запуске** открывается последняя страница (по умолчанию), стартовая
+  страница Fork browser или портал «FXML Кино»; состояние обновлений и **Вернуть версию из пакета**, чтобы
+  вернуться к установленной версии.
+- Ярлык «FXML Кино» на стартовой странице Fork browser нельзя удалить случайно (переместить можно).
 
 Проверено на Samsung UE65TU7500 (2020, Tizen 5.5) и LG 55UP91 (webOS 6).
 
@@ -66,6 +76,8 @@
 | `FxmlKino.wgt` | Приложение для Samsung до Tizen 7 (2017–2021), подписанное так же, как [TizenBrew](https://github.com/reisxd/TizenBrew) подписывает свою сборку для них. Для ТВ 2022+ TizenBrew Installer переподписывает его сам. Также прикреплено к каждому [релизу](https://github.com/bizhuka/FxmlKino-TV/releases). |
 | `FxmlKino.ipk` | Приложение для телевизоров LG на webOS ([INSTALL-LG.ru.md](INSTALL-LG.ru.md)). |
 | `FxmlKino.apk` | Только в релизах (не в этом репозитории): приложение для Android ([INSTALL-ANDROID.ru.md](INSTALL-ANDROID.ru.md)). |
+| `FxmlKino-Installer-win-x64.zip`, `FxmlKino-Installer.apk` | Только в релизах: FxmlKino Installer для телевизоров Samsung, с компьютера на Windows или телефона на Android ([INSTALL-SAMSUNG.ru.md](INSTALL-SAMSUNG.ru.md#fxmlkino-installer-windows-или-android)). Собран из [Apps2Samsung](https://github.com/Apps2Samsung/Apps2Samsung) v3.2.1 (лицензия MIT). |
+| `installer-apps.json`, `icon.png` | Список приложений FxmlKino Installer и значок FxmlKino в нём; установщик читает их отсюда. |
 | `install.bat`, `install.ps1`, `tv-common.ps1`, `sdb.exe`, `FxmlKino-tizen7.wgt`, `README.txt` | Собственный установщик и тестовый пакет автора, для внутреннего использования. Для установки FxmlKino не нужны. |
 
 Этот репозиторий собирается инструментом автора. Исходный код приложения здесь не публикуется.

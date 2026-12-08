@@ -4,7 +4,7 @@
 
 `FxmlKino.apk` (в каждом [релизе](https://github.com/bizhuka/FxmlKino-TV/releases/latest)) — это
 [Fork browser](https://wiki.forkbrowser.top/) для Android со встроенным FxmlKino: парсер работает внутри
-приложения, а портал «FXML Кино» открывается при запуске. Нужен Android 5.0 или новее. Ставится рядом с
+приложения, а портал «FXML Кино» открывается при запуске. Нужен Android 6.0 или новее. Ставится рядом с
 Fork browser, если он у вас есть, и не заменяет его.
 
 **Телефон или планшет:**
