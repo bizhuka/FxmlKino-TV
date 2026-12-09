@@ -2,6 +2,8 @@
 
 [English version](INSTALL-SAMSUNG.md) · [Назад к README](README.ru.md)
 
+**Видеоинструкция:** [fxmlkino.vercel.app/samsung](https://fxmlkino.vercel.app/samsung) · [YouTube](https://youtu.be/9q1H_793zz0)
+
 Используйте **TizenBrew Installer**: он работает на любых Samsung с 2017 года, включая 2022+, и сам
 создаёт сертификат для **вашего** телевизора. Один раз нужен **режим разработчика** на ТВ (см. ниже).
 

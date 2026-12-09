@@ -2,6 +2,8 @@
 
 [English version](INSTALL-LG.md) · [Назад к README](README.ru.md)
 
+**Видеоинструкция:** [fxmlkino.vercel.app/lg](https://fxmlkino.vercel.app/lg) · [YouTube](https://youtu.be/Aj0pS43PTCc)
+
 `FxmlKino.ipk` (в этом репозитории и в каждом [релизе](https://github.com/bizhuka/FxmlKino-TV/releases/latest))
 — то же приложение для телевизоров LG на webOS, с тем же парсером на самом телевизоре.
 

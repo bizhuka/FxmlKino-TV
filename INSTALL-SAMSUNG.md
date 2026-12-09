@@ -2,6 +2,8 @@
 
 [Русская версия](INSTALL-SAMSUNG.ru.md) · [Back to README](README.md)
 
+**Video guide:** [fxmlkino.vercel.app/samsung](https://fxmlkino.vercel.app/samsung) · [YouTube](https://youtu.be/9q1H_793zz0)
+
 Use **TizenBrew Installer**: it works on any Samsung TV from 2017 on, including 2022+, and creates the
 certificate for **your** TV itself. The TV needs **Developer Mode** once (see below).
 

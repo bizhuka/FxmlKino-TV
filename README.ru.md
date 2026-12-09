@@ -2,6 +2,8 @@
 
 [English version](README.md)
 
+**Пошаговые инструкции с видео: [fxmlkino.vercel.app](https://fxmlkino.vercel.app)** · [обзор на YouTube](https://youtu.be/ra_tcWIw6oU)
+
 **FxmlKino** показывает киносайты [HDRezka](https://kz.rezka.biz/), [Kinogo](https://sim.kinogo.tm/) и
 [KinoVibe](https://kinovibe.cc/), каталог TMDB в стиле Lampa и два ТВ-сервиса на телевизорах Samsung
 (Tizen) и LG (webOS), на Android TV, ТВ-приставках и телефонах, в виде страниц

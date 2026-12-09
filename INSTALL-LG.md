@@ -2,6 +2,8 @@
 
 [Русская версия](INSTALL-LG.ru.md) · [Back to README](README.md)
 
+**Video guide:** [fxmlkino.vercel.app/lg](https://fxmlkino.vercel.app/lg) · [YouTube](https://youtu.be/Aj0pS43PTCc)
+
 `FxmlKino.ipk` (in this repository and in each [release](https://github.com/bizhuka/FxmlKino-TV/releases/latest))
 is the same app for LG webOS TVs, with the same parser running on the TV.
 

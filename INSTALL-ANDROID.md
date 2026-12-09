@@ -2,6 +2,8 @@
 
 [Русская версия](INSTALL-ANDROID.ru.md) · [Back to README](README.md)
 
+**Video guide:** [fxmlkino.vercel.app/android](https://fxmlkino.vercel.app/android) · [YouTube](https://youtu.be/oUOYI_vku2w)
+
 `FxmlKino.apk` (in each [release](https://github.com/bizhuka/FxmlKino-TV/releases/latest)) is
 [Fork browser](https://wiki.forkbrowser.top/) for Android with FxmlKino built in: the parser runs inside
 the app, and the «FXML Кино» portal opens on start. Android 6.0 or newer. It installs next to Fork browser,
