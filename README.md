@@ -5,7 +5,7 @@
 **Step-by-step guides with videos: [fxmlkino.vercel.app](https://fxmlkino.vercel.app)** · [overview on YouTube](https://youtu.be/ra_tcWIw6oU)
 
 **FxmlKino** shows the movie sites [HDRezka](https://kz.rezka.biz/), [Kinogo](https://sim.kinogo.tm/) and
-[KinoVibe](https://kinovibe.cc/), a Lampa-style TMDB catalog, and two TV services on Samsung (Tizen) and
+[Filmix](https://filmix.pw/), a Lampa-style TMDB catalog, and two TV services on Samsung (Tizen) and
 LG (webOS) Smart TVs, Android TV, TV boxes and phones, as [Fork browser](https://wiki.forkbrowser.top/wiki/FXML)
 (FXML) pages.
 
