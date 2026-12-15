@@ -5,7 +5,7 @@
 **Step-by-step guides with videos: [fxmlkino.vercel.app](https://fxmlkino.vercel.app)** · [overview on YouTube](https://youtu.be/ra_tcWIw6oU)
 
 **FxmlKino** shows the movie sites [HDRezka](https://kz.rezka.biz/), [Kinogo](https://sim.kinogo.tm/) and
-[Filmix](https://filmix.pw/), a Lampa-style TMDB catalog, and two TV services on Samsung (Tizen) and
+[Filmix](https://filmix.gg/) (its own Fork browser portal, filmix.red), a Lampa-style TMDB catalog, and two TV services on Samsung (Tizen) and
 LG (webOS) Smart TVs, Android TV, TV boxes and phones, as [Fork browser](https://wiki.forkbrowser.top/wiki/FXML)
 (FXML) pages.
 
@@ -21,7 +21,7 @@ TV services (need your own account): [QINO ТВ](QINO.md) · [Казахтеле
 
 ## What it does
 
-- No ads and no account needed for the movie sites.
+- No ads and no account needed for HDRezka and Kinogo.
 - **A title's page** looks like VilkaDB's: the film's backdrop, poster, ratings (TMDB, IMDb, Kinopoisk),
   description, then buttons: the site's videos or seasons, **Трейлеры**, **Торренты**, **Ещё** (the same
   title on the other sites). Below: visitors' comments from the site, the cast with photos, related titles.
@@ -41,6 +41,11 @@ TV services (need your own account): [QINO ТВ](QINO.md) · [Казахтеле
 - **Lampa**: the TMDB catalog the way [Lampa](https://github.com/yumata/lampa) shows it (now watching, in
   cinemas, popular, top, genres, search), title cards with trailers, torrents, TMDB reviews and the cast,
   and a search for the title on the three sites.
+- **Filmix** (since 1.3.15): the portal's Filmix item opens [filmix.red](http://filmix.red/), Filmix's own
+  portal for Fork browser (the real Filmix catalog, up to 4K). It needs a free Filmix account: the first
+  time it shows a 4-character code; enter it on [filmix.gg/consoles](https://filmix.gg/consoles) (page
+  «Приставки», up to 2 devices), then press **OK** on the remote. FullHD and above need Filmix PRO/PRO+.
+  See [FILMIX.md](FILMIX.md).
 - The sites are read **by the TV itself**: once installed, it needs no PC and no server. If the sites
   open on your computer, they should work on your TV too.
 - Everything Fork browser needs is inside the app: it doesn't load its engine from Fork's servers.
